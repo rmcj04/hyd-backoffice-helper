@@ -9,7 +9,7 @@ function waitForElement(selector, callback) {
 }
 
 function checkIsPaymentsPage() {
-    let targetSelector = "#R523935217758210191 > div.t-BreadcrumbRegion-top > div.t-BreadcrumbRegion-body > div.t-BreadcrumbRegion-breadcrumb > ul > li > h1";
+    let targetSelector = "#R1045429125069392539 > div.t-BreadcrumbRegion-top > div.t-BreadcrumbRegion-body > div.t-BreadcrumbRegion-breadcrumb > ul > li";
     return !!document.querySelector(targetSelector);
 }
 
